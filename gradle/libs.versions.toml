@@ -45,5 +45,8 @@ android-library = { id = "com.android.library", version.ref = "agp" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 jetbrains-kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 
+# my
 btshutter-android-library = { id = "btshutter.android.library", version = "unspecified" }
 btshutter-android-library-compose = { id = "btshutter.android.library.compose", version = "unspecified" }
+btshutter-jvm-library = { id = "btshutter.jvm.library" }
+btshutter-android-test = { id = "btshutter.android.test" }

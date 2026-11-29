@@ -21,8 +21,12 @@ gradlePlugin {
             implementationClass = "com.apbley.btshutter.buildlogic.AndroidLibraryComposeConventionPlugin"
         }
         register("jvmLibrary") {
-            id = "btshutter.jvm.library"
+            id = libs.plugins.btshutter.jvm.library.get().pluginId
             implementationClass = "com.apbley.btshutter.buildlogic.JvmLibraryConventionPlugin"
+        }
+        register("androidTest") {
+            id = libs.plugins.btshutter.android.test.get().pluginId
+            implementationClass = "AndroidTestConventionPlugin"
         }
     }
 }
