@@ -8,6 +8,7 @@ dependencies {
     compileOnly(libs.android.gradlePlugin)
     compileOnly(libs.kotlin.gradlePlugin)
     compileOnly(libs.compose.gradlePlugin)
+    compileOnly(libs.ksp.gradlePlugin)
 }
 
 gradlePlugin {
@@ -27,6 +28,14 @@ gradlePlugin {
         register("androidTest") {
             id = libs.plugins.btshutter.android.test.get().pluginId
             implementationClass = "AndroidTestConventionPlugin"
+        }
+        register("hilt") {
+            id = libs.plugins.btshutter.hilt.get().pluginId
+            implementationClass = "com.apbley.btshutter.buildlogic.HiltConventionPlugin"
+        }
+        register("androidRoom") {
+            id = libs.plugins.btshutter.android.room.get().pluginId
+            implementationClass = "com.apbley.btshutter.buildlogic.AndroidRoomConventionPlugin"
         }
     }
 }

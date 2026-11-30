@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.btshutter.android.library.compose)
+    alias(libs.plugins.btshutter.hilt)
 }
 
 android {
