@@ -1,4 +1,4 @@
-package com.apbley.btshutter.ui.theme
+package com.apbley.btshutter.core.designsystem.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
