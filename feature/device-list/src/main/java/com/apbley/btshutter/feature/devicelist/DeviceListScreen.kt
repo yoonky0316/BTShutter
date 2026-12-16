@@ -40,7 +40,7 @@ fun DeviceListRoute(
         onAddDeviceClick = onAddDeviceClick,
         onDeviceClick = onDeviceClick,
     )
-}
+} // 진입점
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
