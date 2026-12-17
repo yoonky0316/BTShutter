@@ -51,12 +51,19 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
+
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+    implementation(libs.androidx.navigation.compose)
 
     implementation(project(":core:designsystem"))
     implementation(project(":feature:device-list"))
     implementation(project(":feature:connection"))
     implementation(project(":feature:camera-remote"))
-    implementation(libs.androidx.navigation.compose)
+
+    implementation(project(":feature:splash"))
+    implementation(project(":data:repository"))
+    implementation(project(":data:network"))
+    implementation(project(":data:local"))
+    implementation(project(":core:bluetooth"))
 }

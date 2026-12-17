@@ -1,6 +1,8 @@
 plugins {
     alias(libs.plugins.btshutter.jvm.library)
 }
-dependencies {
 
+dependencies {
+    implementation(project(":domain:model"))
+    implementation(libs.kotlinx.coroutines.core)
 }

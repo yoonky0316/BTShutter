@@ -7,7 +7,6 @@ android {
 }
 
 dependencies {
-    implementation(libs.androidx.core.ktx)
-    implementation(libs.androidx.compose.material3)
-    implementation(libs.androidx.compose.ui)
+    implementation(project(":domain:model"))
+    implementation(project(":domain:usecase"))
 }
