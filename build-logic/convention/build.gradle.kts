@@ -27,7 +27,7 @@ gradlePlugin {
         }
         register("androidTest") {
             id = libs.plugins.btshutter.android.test.get().pluginId
-            implementationClass = "AndroidTestConventionPlugin"
+            implementationClass = "com.apbley.btshutter.buildlogic.AndroidTestConventionPlugin"
         }
         register("hilt") {
             id = libs.plugins.btshutter.hilt.get().pluginId

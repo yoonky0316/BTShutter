@@ -7,4 +7,7 @@ dependencies {
     implementation(project(":domain:model"))
     implementation(project(":domain:repository"))
     implementation(libs.kotlinx.coroutines.core)
+
+    testImplementation(libs.junit)
+    testImplementation(libs.kotlinx.coroutines.test)
 }
