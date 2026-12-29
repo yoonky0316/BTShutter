@@ -8,8 +8,6 @@ android {
 
 dependencies {
     implementation(project(":core:common"))
-    implementation(project(":core:designsystem"))
     implementation(project(":domain:model"))
     implementation(project(":domain:usecase"))
-    implementation(libs.androidx.hilt.navigation.compose)
 }
