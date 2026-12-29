@@ -2,7 +2,7 @@ package com.apbley.btshutter.feature.cameraremote
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import dagger.hilt.android.lifecycle.HiltViewModel
+
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -11,10 +11,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import javax.inject.Inject
-import kotlin.time.Duration.Companion.milliseconds
-import kotlin.time.Duration.Companion.seconds
 
-@HiltViewModel
 class CameraRemoteViewModel @Inject constructor() : ViewModel()
 {
     private val _uiState = MutableStateFlow(CameraRemoteUiState(connectedDeviceName = "테스트 기기 (더미)"))
@@ -39,12 +36,17 @@ class CameraRemoteViewModel @Inject constructor() : ViewModel()
 
     fun onChangeTimerSeconds(input : String)
     {
-        val filtered = input.filter {
-            it.isDigit()
-        }.take(MAX_NUMBER_LENGTH)
+        if (!isAllowedPositiveInput(input)) return
 
         _uiState.update {
-            it.copy(timerSecondsInput = filtered)
+            it.copy(timerSecondsInput = input)
+        }
+    }
+
+    fun onChangeIntervalToggle(enabled: Boolean)
+    {
+        _uiState.update {
+            it.copy(isIntervalEnabled = enabled)
         }
     }
 
